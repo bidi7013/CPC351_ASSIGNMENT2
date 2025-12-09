@@ -1,0 +1,5 @@
+food_data <- read.csv("Food_Nutrition_Dataset.csv")
+str(food_data)
+print("Summary statistics:")
+summary(food_data)
+head(food_data)
